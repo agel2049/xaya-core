@@ -1,0 +1,8 @@
+{
+  "name": "xaya-core",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "main": "XayaCore.js",
+  "scripts": {"test":"node --test test.cjs","demo":"node demo.js"}
+}
